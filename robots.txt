@@ -4,13 +4,3 @@ Allow: /
 
 # Sitemap
 Sitemap: https://hesabist-app.ir/sitemap.xml
-
-# Crawl-delay (optional, be respectful)
-Crawl-delay: 10
-
-# Disallow admin/private paths (if any)
-# Disallow: /admin/
-# Disallow: /private/
-
-# 404 page (noindex, follow - allowed for crawling but not indexing)
-Allow: /404.html
