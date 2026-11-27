@@ -2,5 +2,4 @@
 User-agent: *
 Allow: /
 
-# Sitemap
 Sitemap: https://hesabist-app.ir/sitemap.xml
